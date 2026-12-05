@@ -1,6 +1,3 @@
-# Intended location: .github/workflows/check.yml (the agent token lacks the workflow scope).
-# Replaces .github/workflows/site-runtime.yml, which builds the removed Docker site.
-
 name: Check
 
 on:
